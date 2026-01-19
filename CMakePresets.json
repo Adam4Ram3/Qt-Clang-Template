@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "clang-cl-qt-debug",
+      "displayName": "Clang-cl (Qt 6.8.3) - Ninja",
+      "description": "使用 Clang 全家桶 (clang-cl + lld + llvm-mt) + 本地 Qt",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "clang-cl",
+        "CMAKE_CXX_COMPILER": "clang-cl",
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_PREFIX_PATH": "D:/Qt/6.8.3",
+        "CMAKE_MT": "llvm-mt" 
+      },
+      "environment": {
+        "PATH": "D:/Qt/6.8.3/bin;$penv{PATH}"
+      },
+      "vendor": {
+        "microsoft.com/VisualStudioSettings/CMake/1.0": {
+          "hostOS": [ "Windows" ],
+          "arch": "x64"
+        }
+      }
+    }
+  ]
+}
