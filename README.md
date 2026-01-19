@@ -1,10 +1,4 @@
-这是一个为你定制的 `README.md`，非常适合放在 GitHub 仓库的首页。它不仅清晰地说明了这个模板怎么用，还解释了我们为了解决 Clang 兼容性问题所做的技术决策（显得很专业）。
 
-你可以直接在 VSCode 中新建一个 `README.md` 文件，把下面的内容复制进去。
-
----
-
-```markdown
 # Qt 6 + Clang (MSVC ABI) + VSCode Template for Windows
 
 这是一个为 Windows 平台打造的现代 C++ 开发模板。它结合了 **Qt 6.8**、**LLVM Clang** 编译器、**Ninja** 构建系统以及 **VSCode**，旨在提供轻量、高速且无需繁琐配置的开发体验。
@@ -25,13 +19,13 @@
 
 在使用此模板前，请确保你的 Windows 环境已安装：
 
-1.  **Visual Studio Build Tools** (或 VS Community)
+1. **Visual Studio Build Tools** (或 VS Community)
     * *必需组件*: "C++ 桌面开发" (我们需要微软的标准库 STL 和 CRT)。
-2.  **LLVM (Clang)**
+2. **LLVM (Clang)**
     * 建议添加到系统 PATH。
-3.  **Ninja**
+3. **Ninja**
     * 建议添加到系统 PATH。
-4.  **Qt 6.8.3 (MSVC 2022 build)**
+4. **Qt 6.8.3 (MSVC 2022 build)**
     * 本模板默认配置路径为: `D:/Qt/6.8.3`
     * *如果你安装在其他位置，请修改 `CMakePresets.json`。*
 
@@ -42,8 +36,7 @@
 
 ### 2. 克隆到本地
 ```bash
-git clone [https://github.com/你的用户名/你的新项目名.git](https://github.com/你的用户名/你的新项目名.git)
-
+git clone https://github.com/你的用户名/你的新项目名.git
 ```
 
 ### 3. 修改项目名称
@@ -51,7 +44,7 @@ git clone [https://github.com/你的用户名/你的新项目名.git](https://gi
 打开 `CMakeLists.txt`，修改第一行的项目名称：
 
 ```cmake
-# 将 "MyQtProject" 改为你实际的项目名
+# 将 "QtClangTemplate" 改为你实际的项目名
 project(你的新项目名 LANGUAGES CXX)
 
 ```
@@ -103,12 +96,3 @@ project(你的新项目名 LANGUAGES CXX)
 ---
 
 Happy Coding! 🚀
-
-```
-
----
-
-### 给你的额外建议：
-将这个文件保存后，按照刚才的 git 步骤再次提交并 push 上去。这样以后你再点开 GitHub 仓库，首页就会显得非常整洁、专业，而且即使过了半年你忘了环境怎么配，看一眼 README 就全想起来了。
-
-```

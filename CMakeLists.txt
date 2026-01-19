@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.20)
 # ==========================================
 # TODO: 新建项目时，只改下面这一行名字即可
 # ==========================================
-project(MyQtProject LANGUAGES CXX)
+project(QtClangTemplate LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)

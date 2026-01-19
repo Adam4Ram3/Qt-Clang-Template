@@ -3,8 +3,9 @@ build/
 out/
 bin/
 
-# 忽略 VSCode 配置文件 (个人偏好不提交)
-.vscode/
+# VSCode 配置文件
+.vscode/*
+!.vscode/settings.json
 
 # 忽略 Qt 生成的临时文件
 *.user

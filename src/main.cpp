@@ -1,6 +1,6 @@
 #include <QApplication>
-#include <QMainWindow>
 #include <QLabel>
+#include <QMainWindow>
 #include <QVBoxLayout>
 #include <QWidget>
 
@@ -18,7 +18,7 @@ int main(int argc, char *argv[]) {
 
     QLabel *label = new QLabel("Hello, Adam4Ram3! Ready to code.");
     label->setAlignment(Qt::AlignCenter);
-    
+
     // 设置字体样式
     QFont font = label->font();
     font.setPointSize(24);
@@ -26,7 +26,7 @@ int main(int argc, char *argv[]) {
     label->setFont(font);
 
     layout->addWidget(label);
-    
+
     // 装载中心部件
     mainWindow.setCentralWidget(centralWidget);
     mainWindow.show();
